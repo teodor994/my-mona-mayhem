@@ -21,4 +21,5 @@ function updateToggleIcon() {
     btn.innerHTML = isLight ? '🌙 Dark' : '☀️ Light';
 }
 
+window.toggleTheme = toggleTheme;
 document.addEventListener('DOMContentLoaded', updateToggleIcon);
